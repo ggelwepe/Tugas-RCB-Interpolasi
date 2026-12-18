@@ -1,0 +1,6 @@
+[submodule "StableSR"]
+	path = StableSR
+	url = https://github.com/IceClear/StableSR.git
+[submodule "SupResDiffGAN"]
+	path = SupResDiffGAN
+	url = https://github.com/Dawir7/SupResDiffGAN.git
