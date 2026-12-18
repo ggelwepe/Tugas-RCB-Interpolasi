@@ -6,7 +6,7 @@ REM between conda MKL (numpy/scipy) and pip opencv-python.
 set KMP_DUPLICATE_LIB_OK=TRUE
 
 echo === Running upscaling_demo.ipynb ===
-C:\Users\ardian\miniconda3\envs\citra\python.exe -m jupyter nbconvert --to notebook --execute upscaling_demo.ipynb --output upscaling_demo.ipynb --ExecutePreprocessor.timeout=7200
+%USERPROFILE%\miniconda3\envs\citra\python.exe -m jupyter nbconvert --to notebook --execute upscaling_demo.ipynb --output upscaling_demo.ipynb --ExecutePreprocessor.timeout=7200
 
 if %errorlevel% equ 0 (
     echo === Notebook executed successfully ===
