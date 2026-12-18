@@ -1,0 +1,16 @@
+﻿# Large model checkpoints / weights (kept locally, not on GitHub)
+weights/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Logs / temp
+nbexec.log
+*.log
